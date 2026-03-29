@@ -1,0 +1,87 @@
+{
+  "date": "2026-03-28",
+  "source_url": "https://nba.hupu.com/games/2026-03-28",
+  "fetched_at": "2026-03-28T08:45:50.223349+00:00",
+  "games": [
+    {
+      "game_id": "168513",
+      "team_1": "快船",
+      "team_2": "步行者",
+      "score_1": 114,
+      "score_2": 113,
+      "status": "已结束"
+    },
+    {
+      "game_id": "168514",
+      "team_1": "热火",
+      "team_2": "骑士",
+      "score_1": 128,
+      "score_2": 149,
+      "status": "已结束"
+    },
+    {
+      "game_id": "168515",
+      "team_1": "老鹰",
+      "team_2": "凯尔特人",
+      "score_1": 102,
+      "score_2": 109,
+      "status": "已结束"
+    },
+    {
+      "game_id": "168516",
+      "team_1": "火箭",
+      "team_2": "灰熊",
+      "score_1": 119,
+      "score_2": 109,
+      "status": "已结束"
+    },
+    {
+      "game_id": "168517",
+      "team_1": "公牛",
+      "team_2": "雷霆",
+      "score_1": 113,
+      "score_2": 131,
+      "status": "已结束"
+    },
+    {
+      "game_id": "168518",
+      "team_1": "鹈鹕",
+      "team_2": "猛龙",
+      "score_1": 106,
+      "score_2": 119,
+      "status": "已结束"
+    },
+    {
+      "game_id": "168519",
+      "team_1": "爵士",
+      "team_2": "掘金",
+      "score_1": 129,
+      "score_2": 135,
+      "status": "已结束"
+    },
+    {
+      "game_id": "168520",
+      "team_1": "独行侠",
+      "team_2": "开拓者",
+      "score_1": 100,
+      "score_2": 93,
+      "status": "已结束"
+    },
+    {
+      "game_id": "168521",
+      "team_1": "奇才",
+      "team_2": "勇士",
+      "score_1": 126,
+      "score_2": 131,
+      "status": "已结束"
+    },
+    {
+      "game_id": "168522",
+      "team_1": "篮网",
+      "team_2": "湖人",
+      "score_1": 99,
+      "score_2": 116,
+      "status": "已结束"
+    }
+  ]
+}

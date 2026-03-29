@@ -1,0 +1,4 @@
+[[permission]]
+identifier = "allow-quit"
+description = "Allow frontend to exit the app (tray menu)."
+commands.allow = ["quit"]
